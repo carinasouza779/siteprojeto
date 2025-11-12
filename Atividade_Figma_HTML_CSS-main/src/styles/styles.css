@@ -1,0 +1,176 @@
+@import url(./global.css); /*Importando o CSS global para o styles*/
+/*header*/
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px 0px;
+    background-color: var(--color-neutral-silver);
+}
+
+.logo-header img {
+    width: 154px;
+    height: 24px;
+}
+
+.nav-header ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+
+.nav-header ul li a{
+    color: var(--color-neutral-black);
+    font-weight: var(--font-headline-2-size);
+    transition: 0.3s;
+}
+
+.nav-header ul li a:hover{
+    color: var(--color-primary);
+    text-decoration: underline;
+}
+
+.container-btn-header button {
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.container-btn-header .btn-login{
+    background-color: var(--color-neutral-silver);
+}
+
+.container-btn-header .btn-login a{
+    color: var(--color-primary);
+}
+.container-btn-header .btn-sign-up{
+     background-color: var(--color-primary);
+}
+.container-btn-header .btn-sign-up a{
+     color: var(--color-neutral-white);
+}
+
+/*main*/
+main{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:104px;
+    padding: 96px 0;
+    background-color: var(--color-neutral-silver);
+}
+.content-hero{
+    display:flex;
+    gap:16px;
+    width:657px;
+
+    flex-direction:column;
+
+}
+
+.content-hero h1{
+    font-size:var(--font-headline-1-size);
+}
+
+.content-hero span{
+    color: var(--color-primary);
+}
+
+.btm-primary{
+    display:flex;
+    margin: 30px;
+   
+    background-color: var(--color-primary)
+    
+}
+/*main fim*/
+/*------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+/*our clients*/
+.our-clients{
+    display:flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+    margin: 40px 0px;
+}
+
+
+.content-our-clients{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+}
+
+/*our manage*/
+.content-manage{
+
+    display:flex;
+    flex-direction: column;
+    
+    gap: 16px;
+    align-items: center;
+    margin: 40px 0px;
+    text-align: center;
+    gap: 16px;
+    box-shadow: inset;
+
+}
+
+.container-icon-empresa-manage{
+    
+    display: flex;
+    flex-direction: column;
+    height: 416px;
+    width: 392px;
+    text-align: center;
+    margin: 50px;
+    gap: 16px;
+    margin: 50px;
+    align-items: center;
+
+    box-shadow: 0 2px 3px rgb(218, 218, 218);
+}
+
+.tamanhoh2{
+    gap: 16px;
+    flex-direction: column;
+    font-size: var(--font-headline-2-size);
+
+}
+
+.container-icon1-empresa-manage{
+    display: flex;
+    flex-direction: column;
+    height: 416px;
+    width: 392px;
+    text-align: center;
+    margin: 50px;
+    gap: 16px;
+    margin: 50px;
+    align-items: center;
+
+    box-shadow: 0 2px 3px rgb(218, 218, 218);
+}
+
+.container-icon2-empresa-manage{
+    display: flex;
+    flex-direction: column;
+    height: 416px;
+    width: 392px;
+    text-align: center;
+    margin: 50px;
+    gap: 16px;
+
+    margin: 50px;
+    align-items: center;
+
+    box-shadow: 0 2px 3px rgb(218, 218, 218);
+}
+
+.icon{
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    flex-direction: row;
+}
